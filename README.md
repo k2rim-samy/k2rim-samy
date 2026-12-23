@@ -6,7 +6,7 @@ Egyptian developer building Android apps, websites, and interactive experiences.
 
 - **KimQR** — QR and barcode scanner and generator built with Kotlin and Flutter, published on APKPure.
 - **Flower** — a small interactive website for sending a digital flower.
-- **سليمه** — a Quran mushaf app currently in development.
+- **Salima** — a Quran mushaf app currently in development.
 - **Kova** — a chat web app currently in development.
 
 ## I build with
