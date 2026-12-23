@@ -13,6 +13,5 @@ Kotlin · Flutter · TypeScript · React · HTML · CSS · JavaScript
 
 ## Find me
 
-- Email: [karim2xm@gmail.com](mailto:karim2xm@gmail.com)
 - GitHub: [k2rim-samy](https://github.com/k2rim-samy)
 - Hugging Face: [K2rim](https://huggingface.co/K2rim)
